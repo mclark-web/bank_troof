@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { IBM_Plex_Mono, IBM_Plex_Sans, Newsreader } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import { LedgerBanner, SiteFooter, SiteHeader } from "@/components/chrome";
 import { OG_SITE_NAME, SHARE_IMAGE, SITE_URL } from "@/lib/site-urls";
 import "./globals.css";
@@ -78,6 +79,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </main>
           <SiteFooter />
         </div>
+        <Analytics />
       </body>
     </html>
   );
