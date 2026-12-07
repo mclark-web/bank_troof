@@ -421,6 +421,20 @@ export const BANKS: BankSeed[] = [
     headquarters: "New York",
     description: "Melius Research is an equity-research firm based in New York.",
   },
+  {
+    slug: "da-davidson",
+    name: "D.A. Davidson",
+    shortName: "D.A. Davidson",
+    headquarters: "Great Falls",
+    description: "D.A. Davidson is a financial-services firm based in Great Falls.",
+  },
+  {
+    slug: "scotiabank",
+    name: "Scotiabank",
+    shortName: "Scotiabank",
+    headquarters: "Toronto",
+    description: "Scotiabank is a bank based in Toronto.",
+  },
 ];
 
 const ANALYST_TITLE = "Equity research analyst";
@@ -524,7 +538,7 @@ export const ANALYSTS: AnalystSeed[] = [
   { slug: "joseph-spak", name: "Joseph Spak", title: ANALYST_TITLE, bankSlug: "ubs", sector: "Consumer", startedYear: 2026 },
   { slug: "mark-delaney", name: "Mark Delaney", title: ANALYST_TITLE, bankSlug: "goldman", sector: "Consumer", startedYear: 2026 },
   { slug: "rajat-gupta", name: "Rajat Gupta", title: ANALYST_TITLE, bankSlug: "jpmorgan", sector: "Consumer", startedYear: 2026 },
-  { slug: "argus-desk", name: "Argus Research desk", title: "Research desk", bankSlug: "argus", sector: "Industrials", startedYear: 2026 },
+  { slug: "argus-desk", name: "Argus Research desk", title: "Research desk", bankSlug: "argus", sector: "Industrials, Healthcare", startedYear: 2026 },
   { slug: "baird-desk", name: "Baird desk", title: "Research desk", bankSlug: "baird", sector: "Industrials, Technology, Consumer, Healthcare", startedYear: 2026 },
   { slug: "barclays-desk", name: "Barclays desk", title: "Research desk", bankSlug: "barclays", sector: "Technology, Industrials, Consumer, Healthcare", startedYear: 2026 },
   { slug: "berenberg-desk", name: "Berenberg desk", title: "Research desk", bankSlug: "berenberg", sector: "Technology, Media", startedYear: 2026 },
@@ -567,17 +581,17 @@ export const ANALYSTS: AnalystSeed[] = [
   { slug: "piper-desk", name: "Piper Sandler desk", title: "Research desk", bankSlug: "piper", sector: "Healthcare, Consumer, Industrials, Financials", startedYear: 2026 },
   { slug: "ladenburg-desk", name: "Ladenburg Thalmann desk", title: "Research desk", bankSlug: "ladenburg", sector: "Financials", startedYear: 2026 },
   { slug: "kbw-desk", name: "Keefe, Bruyette & Woods desk", title: "Research desk", bankSlug: "kbw", sector: "Technology", startedYear: 2026 },
-  { slug: "jefferies-desk", name: "Jefferies desk", title: "Research desk", bankSlug: "jefferies", sector: "Technology, Industrials, Healthcare, Energy", startedYear: 2026 },
+  { slug: "jefferies-desk", name: "Jefferies desk", title: "Research desk", bankSlug: "jefferies", sector: "Technology, Industrials, Healthcare, Energy, Financials", startedYear: 2026 },
   { slug: "hc-wainwright-desk", name: "H.C. Wainwright desk", title: "Research desk", bankSlug: "hc-wainwright", sector: "Healthcare", startedYear: 2026 },
   { slug: "btig-desk", name: "BTIG desk", title: "Research desk", bankSlug: "btig", sector: "Technology, Media", startedYear: 2026 },
   { slug: "roth-desk", name: "Roth Capital desk", title: "Research desk", bankSlug: "roth", sector: "Technology, Healthcare, Industrials", startedYear: 2026 },
   { slug: "loop-desk", name: "Loop Capital desk", title: "Research desk", bankSlug: "loop", sector: "Technology", startedYear: 2026 },
   { slug: "stephens-desk", name: "Stephens desk", title: "Research desk", bankSlug: "stephens", sector: "Industrials", startedYear: 2026 },
   { slug: "redburn-desk", name: "Rothschild & Co Redburn desk", title: "Research desk", bankSlug: "redburn", sector: "Technology, Healthcare", startedYear: 2026 },
-  { slug: "stifel-desk", name: "Stifel desk", title: "Research desk", bankSlug: "stifel", sector: "Consumer, Healthcare", startedYear: 2026 },
+  { slug: "stifel-desk", name: "Stifel desk", title: "Research desk", bankSlug: "stifel", sector: "Consumer, Healthcare, Technology", startedYear: 2026 },
   { slug: "td-cowen-desk", name: "TD Cowen desk", title: "Research desk", bankSlug: "td-cowen", sector: "Industrials, Healthcare, Technology", startedYear: 2026 },
   { slug: "guggenheim-desk", name: "Guggenheim Securities desk", title: "Research desk", bankSlug: "guggenheim", sector: "Technology, Media, Industrials, Healthcare, Energy", startedYear: 2026 },
-  { slug: "mizuho-desk", name: "Mizuho desk", title: "Research desk", bankSlug: "mizuho", sector: "Consumer, Industrials, Financials", startedYear: 2026 },
+  { slug: "mizuho-desk", name: "Mizuho desk", title: "Research desk", bankSlug: "mizuho", sector: "Consumer, Industrials, Financials, Technology", startedYear: 2026 },
   { slug: "evercore-desk", name: "Evercore ISI desk", title: "Research desk", bankSlug: "evercore", sector: "Technology, Healthcare, Media", startedYear: 2026 },
   { slug: "stonex-desk", name: "StoneX desk", title: "Research desk", bankSlug: "stonex", sector: "Financials, Media, Consumer, Technology", startedYear: 2026 },
   { slug: "gordon-haskett-desk", name: "Gordon Haskett desk", title: "Research desk", bankSlug: "gordon-haskett", sector: "Consumer", startedYear: 2026 },
@@ -589,6 +603,11 @@ export const ANALYSTS: AnalystSeed[] = [
   { slug: "matt-obrien", name: "Matt O'Brien", title: ANALYST_TITLE, bankSlug: "piper", sector: "Healthcare", startedYear: 2026 },
   { slug: "peter-keith", name: "Peter Keith", title: ANALYST_TITLE, bankSlug: "piper", sector: "Consumer", startedYear: 2026 },
   { slug: "stephen-grambling", name: "Stephen Grambling", title: ANALYST_TITLE, bankSlug: "morgan-stanley", sector: "Consumer", startedYear: 2026 },
+  { slug: "erika-najarian", name: "Erika Najarian", title: ANALYST_TITLE, bankSlug: "ubs", sector: "Financials", startedYear: 2026 },
+  { slug: "mathieu-robilliard", name: "Mathieu Robilliard", title: ANALYST_TITLE, bankSlug: "barclays", sector: "Media", startedYear: 2026 },
+  { slug: "clsa-desk", name: "CLSA desk", title: "Research desk", bankSlug: "clsa", sector: "Consumer, Technology", startedYear: 2026 },
+  { slug: "da-davidson-desk", name: "D.A. Davidson desk", title: "Research desk", bankSlug: "da-davidson", sector: "Media", startedYear: 2026 },
+  { slug: "scotiabank-desk", name: "Scotiabank desk", title: "Research desk", bankSlug: "scotiabank", sector: "Technology", startedYear: 2026 },
 ];
 
 export const TICKERS: TickerSeed[] = [
@@ -835,5 +854,5 @@ export const TICKERS: TickerSeed[] = [
   { symbol: "VLRS", name: "Volaris", sector: "Industrials", industry: "Airlines", exchange: "NYSE" },
 ];
 
-export const AS_OF = new Date("2026-11-27T00:00:00.000Z");
+export const AS_OF = new Date("2026-12-04T00:00:00.000Z");
 export const PATH_START = new Date("2024-01-02T00:00:00.000Z");
