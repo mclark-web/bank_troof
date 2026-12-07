@@ -3,9 +3,9 @@ import test from "node:test";
 import { adjustedClose, addUtcDays, AS_OF_LABEL, bindHistoricalPrices, entryCloseLabel, filedEntryPrint, formatAsOfLabel, forwardClose, isoDate, PRICE_SOURCE, QUOTE_AS_OF, tradingSession } from "./quotes";
 
 test("the published as-of date is the last session in the adjusted-close file", () => {
-  assert.equal(QUOTE_AS_OF, "2026-11-27");
+  assert.equal(QUOTE_AS_OF, "2026-12-04");
   assert.equal(AS_OF_LABEL, formatAsOfLabel(QUOTE_AS_OF));
-  assert.equal(AS_OF_LABEL, "27 Nov 2026");
+  assert.equal(AS_OF_LABEL, "4 Dec 2026");
   assert.ok(PRICE_SOURCE.includes(AS_OF_LABEL));
   assert.equal(PRICE_SOURCE.includes("Oct 22, 2026"), false);
   assert.equal(adjustedClose("AAPL", new Date("2026-10-21T00:00:00.000Z")), 343.73);
@@ -22,6 +22,12 @@ test("the published as-of date is the last session in the adjusted-close file", 
   assert.equal(adjustedClose("NVDA", new Date("2026-11-24T00:00:00.000Z")), 155.38);
   assert.equal(adjustedClose("NVDA", new Date("2026-11-25T00:00:00.000Z")), 149.3);
   assert.equal(adjustedClose("NVDA", new Date("2026-11-27T00:00:00.000Z")), 150.49);
+  assert.equal(adjustedClose("AAPL", new Date("2026-11-30T00:00:00.000Z")), 354);
+  assert.equal(adjustedClose("AAPL", new Date("2026-12-04T00:00:00.000Z")), 345.87);
+  assert.equal(adjustedClose("NVDA", new Date("2026-11-30T00:00:00.000Z")), 152.55);
+  assert.equal(adjustedClose("NVDA", new Date("2026-12-01T00:00:00.000Z")), 156.67);
+  assert.equal(adjustedClose("NVDA", new Date("2026-12-02T00:00:00.000Z")), 151.96);
+  assert.equal(adjustedClose("NVDA", new Date("2026-12-04T00:00:00.000Z")), 139.03);
   assert.equal(forwardClose("AAPL", new Date("2026-10-27T00:00:00.000Z"), 14), 348.25);
   assert.equal(forwardClose("AAPL", new Date("2026-10-07T00:00:00.000Z"), 14), 343.73);
   assert.equal(forwardClose("AAPL", new Date("2026-10-08T00:00:00.000Z"), 14), 347.96);
